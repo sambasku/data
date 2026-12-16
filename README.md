@@ -16,6 +16,10 @@ Lisensi gabungan: CC BY-SA 4.0. Metadata juga tertanam di field `sources` region
 Catatan: `id` memakai slug internal (`kecamatan/desa`), bukan kode Kemendagri. Semua entri
 level desa berlabel `desa` (tidak dibedakan dari kelurahan).
 
+`adm1Code` sampai `adm4Code` adalah kode Kemendagri bertitik (`61`, `61.01`,
+`61.01.19`, `61.01.19.2004`). `code` tetap kode BPS 10 digit. `wikipediaUrl`
+hanya di desa yang punya halaman Wikipedia bahasa Indonesia.
+
 ## places.json
 
 **Non-SoT setelah Places CRUD.** Sumber kebenaran live = tabel Turso

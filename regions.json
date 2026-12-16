@@ -24,1498 +24,2521 @@
       "name": "Sambas",
       "type": "kecamatan",
       "lat": 1.34636,
-      "lng": 109.31004
+      "lng": 109.31004,
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.01"
     },
     {
       "id": "teluk-keramat",
       "name": "Teluk Keramat",
       "type": "kecamatan",
       "lat": 1.47741,
-      "lng": 109.20644
+      "lng": 109.20644,
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.02"
     },
     {
       "id": "sebawi",
       "name": "Sebawi",
       "type": "kecamatan",
       "lat": 1.27178,
-      "lng": 109.24314
+      "lng": 109.24314,
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.15"
     },
     {
       "id": "sejangkung",
       "name": "Sejangkung",
       "type": "kecamatan",
       "lat": 1.42436,
-      "lng": 109.51743
+      "lng": 109.51743,
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.06"
     },
     {
       "id": "sajad",
       "name": "Sajad",
       "type": "kecamatan",
       "lat": 1.37523,
-      "lng": 109.41153
+      "lng": 109.41153,
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.14"
     },
     {
       "id": "jawai",
       "name": "Jawai",
       "type": "kecamatan",
       "lat": 1.38467,
-      "lng": 109.0839
+      "lng": 109.0839,
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.03"
     },
     {
       "id": "jawai-selatan",
       "name": "Jawai Selatan",
       "type": "kecamatan",
       "lat": 1.2516,
-      "lng": 109.01747
+      "lng": 109.01747,
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.16"
     },
     {
       "id": "tebas",
       "name": "Tebas",
       "type": "kecamatan",
       "lat": 1.13519,
-      "lng": 109.2057
+      "lng": 109.2057,
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.04"
     },
     {
       "id": "tekarang",
       "name": "Tekarang",
       "type": "kecamatan",
       "lat": 1.28685,
-      "lng": 109.10514
+      "lng": 109.10514,
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.12"
     },
     {
       "id": "pemangkat",
       "name": "Pemangkat",
       "type": "kecamatan",
       "lat": 1.15042,
-      "lng": 108.96997
+      "lng": 108.96997,
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.05"
     },
     {
       "id": "semparuk",
       "name": "Semparuk",
       "type": "kecamatan",
       "lat": 1.1479,
-      "lng": 109.06738
+      "lng": 109.06738,
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.13"
     },
     {
       "id": "salatiga",
       "name": "Salatiga",
       "type": "kecamatan",
       "lat": 1.1195,
-      "lng": 108.99147
+      "lng": 108.99147,
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.18"
     },
     {
       "id": "subah",
       "name": "Subah",
       "type": "kecamatan",
       "lat": 1.19925,
-      "lng": 109.44948
+      "lng": 109.44948,
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.10"
     },
     {
       "id": "selakau",
       "name": "Selakau",
       "type": "kecamatan",
       "lat": 1.05487,
-      "lng": 109.01639
+      "lng": 109.01639,
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.07"
     },
     {
       "id": "selakau-timur",
       "name": "Selakau Timur",
       "type": "kecamatan",
       "lat": 1.02832,
-      "lng": 109.13269
+      "lng": 109.13269,
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.19"
     },
     {
       "id": "galing",
       "name": "Galing",
       "type": "kecamatan",
       "lat": 1.60128,
-      "lng": 109.37641
+      "lng": 109.37641,
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.11"
     },
     {
       "id": "tangaran",
       "name": "Tangaran",
       "type": "kecamatan",
       "lat": 1.54087,
-      "lng": 109.16182
+      "lng": 109.16182,
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.17"
     },
     {
       "id": "paloh",
       "name": "Paloh",
       "type": "kecamatan",
       "lat": 1.85241,
-      "lng": 109.45327
+      "lng": 109.45327,
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.08"
     },
     {
       "id": "sajingan-besar",
       "name": "Sajingan Besar",
       "type": "kecamatan",
       "lat": 1.60426,
-      "lng": 109.60148
+      "lng": 109.60148,
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.09"
     },
     {
       "id": "selakau/semelagi-besar",
       "name": "Semelagi Besar",
       "type": "desa",
       "parentId": "selakau",
-      "code": "6101010001"
+      "code": "6101010001",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.07",
+      "adm4Code": "61.01.07.2001",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Semelagi_Besar,_Selakau,_Sambas"
     },
     {
       "id": "selakau/sungai-daun",
       "name": "Sungai Daun",
       "type": "desa",
       "parentId": "selakau",
-      "code": "6101010002"
+      "code": "6101010002",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.07",
+      "adm4Code": "61.01.07.2002",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Sungai_Daun,_Selakau,_Sambas"
     },
     {
       "id": "selakau/sungai-rusa",
       "name": "Sungai Rusa",
       "type": "desa",
       "parentId": "selakau",
-      "code": "6101010003"
+      "code": "6101010003",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.07",
+      "adm4Code": "61.01.07.2003",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Sungai_Rusa,_Selakau,_Sambas"
     },
     {
       "id": "selakau/pangkalan-bemban",
       "name": "Pangkalan Bemban",
       "type": "desa",
       "parentId": "selakau",
-      "code": "6101010004"
+      "code": "6101010004",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.07",
+      "adm4Code": "61.01.07.2013",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Pangkalan_Bemban,_Selakau,_Sambas"
     },
     {
       "id": "selakau/sungai-nyirih",
       "name": "Sungai Nyirih",
       "type": "desa",
       "parentId": "selakau",
-      "code": "6101010005"
+      "code": "6101010005",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.07",
+      "adm4Code": "61.01.07.2004",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Sungai_Nyirih,_Selakau,_Sambas"
     },
     {
       "id": "selakau/kuala",
       "name": "Kuala",
       "type": "desa",
       "parentId": "selakau",
-      "code": "6101010006"
+      "code": "6101010006",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.07",
+      "adm4Code": "61.01.07.2005",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Kuala,_Selakau,_Sambas"
     },
     {
       "id": "selakau/parit-baru",
       "name": "Parit Baru",
       "type": "desa",
       "parentId": "selakau",
-      "code": "6101010007"
+      "code": "6101010007",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.07",
+      "adm4Code": "61.01.07.2006",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Parit_Baru,_Selakau,_Sambas"
     },
     {
       "id": "selakau/twi-mentibar",
       "name": "Twi Mentibar",
       "type": "desa",
       "parentId": "selakau",
-      "code": "6101010008"
+      "code": "6101010008",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.07",
+      "adm4Code": "61.01.07.2007",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Twi_Mentibar,_Selakau,_Sambas"
     },
     {
       "id": "selakau/bentunai",
       "name": "Bentunai",
       "type": "desa",
       "parentId": "selakau",
-      "code": "6101010009"
+      "code": "6101010009",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.07",
+      "adm4Code": "61.01.07.2008",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Bentunai,_Selakau,_Sambas"
     },
     {
       "id": "selakau/parit-kongsi",
       "name": "Parit Kongsi",
       "type": "desa",
       "parentId": "selakau",
-      "code": "6101010010"
+      "code": "6101010010",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.07",
+      "adm4Code": "61.01.07.2014",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Parit_Kongsi,_Selakau,_Sambas"
     },
     {
       "id": "selakau/gayung-bersambut",
       "name": "Gayung Bersambut",
       "type": "desa",
       "parentId": "selakau",
-      "code": "6101010011"
+      "code": "6101010011",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.07",
+      "adm4Code": "61.01.07.2015",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Gayung_Bersambut,_Selakau,_Sambas"
     },
     {
       "id": "selakau-timur/gelik",
       "name": "Gelik",
       "type": "desa",
       "parentId": "selakau-timur",
-      "code": "6101011001"
+      "code": "6101011001",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.19",
+      "adm4Code": "61.01.19.2001",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Gelik,_Selakau_Timur,_Sambas"
     },
     {
       "id": "selakau-timur/seranggam",
       "name": "Seranggam",
       "type": "desa",
       "parentId": "selakau-timur",
-      "code": "6101011002"
+      "code": "6101011002",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.19",
+      "adm4Code": "61.01.19.2002",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Seranggam,_Selakau_Timur,_Sambas"
     },
     {
       "id": "selakau-timur/selakau-tua",
       "name": "Selakau Tua",
       "type": "desa",
       "parentId": "selakau-timur",
-      "code": "6101011003"
+      "code": "6101011003",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.19",
+      "adm4Code": "61.01.19.2003",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Selakau_Tua,_Selakau_Timur,_Sambas"
     },
     {
       "id": "selakau-timur/buduk-sempadang",
       "name": "Buduk Sempadang",
       "type": "desa",
       "parentId": "selakau-timur",
-      "code": "6101011004"
+      "code": "6101011004",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.19",
+      "adm4Code": "61.01.19.2004",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Buduk_Sempadang,_Selakau_Timur,_Sambas"
     },
     {
       "id": "pemangkat/perapakan",
       "name": "Perapakan",
       "type": "desa",
       "parentId": "pemangkat",
-      "code": "6101020011"
+      "code": "6101020011",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.05",
+      "adm4Code": "61.01.05.2013",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Perapakan,_Pemangkat,_Sambas"
     },
     {
       "id": "pemangkat/jelutung",
       "name": "Jelutung",
       "type": "desa",
       "parentId": "pemangkat",
-      "code": "6101020012"
+      "code": "6101020012",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.05",
+      "adm4Code": "61.01.05.2005",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Jelutung,_Pemangkat,_Sambas"
     },
     {
       "id": "pemangkat/harapan",
       "name": "Harapan",
       "type": "desa",
       "parentId": "pemangkat",
-      "code": "6101020013"
+      "code": "6101020013",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.05",
+      "adm4Code": "61.01.05.2002",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Harapan,_Pemangkat,_Sambas"
     },
     {
       "id": "pemangkat/penjajap",
       "name": "Penjajap",
       "type": "desa",
       "parentId": "pemangkat",
-      "code": "6101020014"
+      "code": "6101020014",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.05",
+      "adm4Code": "61.01.05.2003"
     },
     {
       "id": "pemangkat/pemangkat-kota",
       "name": "Pemangkat Kota",
       "type": "desa",
       "parentId": "pemangkat",
-      "code": "6101020015"
+      "code": "6101020015",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.05",
+      "adm4Code": "61.01.05.2001",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Pemangkat_Kota,_Pemangkat,_Sambas"
     },
     {
       "id": "pemangkat/sebatuan",
       "name": "Sebatuan",
       "type": "desa",
       "parentId": "pemangkat",
-      "code": "6101020016"
+      "code": "6101020016",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.05",
+      "adm4Code": "61.01.05.2016",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Sebatuan,_Pemangkat,_Sambas"
     },
     {
       "id": "pemangkat/gugah-sejahtera",
       "name": "Gugah Sejahtera",
       "type": "desa",
       "parentId": "pemangkat",
-      "code": "6101020017"
+      "code": "6101020017",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.05",
+      "adm4Code": "61.01.05.2017",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Gugah_Sejahtera,_Pemangkat,_Sambas"
     },
     {
       "id": "pemangkat/lonam",
       "name": "Lonam",
       "type": "desa",
       "parentId": "pemangkat",
-      "code": "6101020018"
+      "code": "6101020018",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.05",
+      "adm4Code": "61.01.05.2018",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Lonam,_Pemangkat,_Sambas"
     },
     {
       "id": "semparuk/seburing",
       "name": "Seburing",
       "type": "desa",
       "parentId": "semparuk",
-      "code": "6101021001"
+      "code": "6101021001",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.13",
+      "adm4Code": "61.01.13.2005",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Seburing,_Semparuk,_Sambas"
     },
     {
       "id": "semparuk/sepadu",
       "name": "Sepadu",
       "type": "desa",
       "parentId": "semparuk",
-      "code": "6101021002"
+      "code": "6101021002",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.13",
+      "adm4Code": "61.01.13.2004",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Sepadu,_Semparuk,_Sambas"
     },
     {
       "id": "semparuk/sepinggan",
       "name": "Sepinggan",
       "type": "desa",
       "parentId": "semparuk",
-      "code": "6101021003"
+      "code": "6101021003",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.13",
+      "adm4Code": "61.01.13.2003",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Sepinggan,_Semparuk,_Sambas"
     },
     {
       "id": "semparuk/semparuk",
       "name": "Semparuk",
       "type": "desa",
       "parentId": "semparuk",
-      "code": "6101021004"
+      "code": "6101021004",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.13",
+      "adm4Code": "61.01.13.2002",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Semparuk,_Semparuk,_Sambas"
     },
     {
       "id": "semparuk/singaraya",
       "name": "Singaraya",
       "type": "desa",
       "parentId": "semparuk",
-      "code": "6101021005"
+      "code": "6101021005",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.13",
+      "adm4Code": "61.01.13.2001",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Singaraya,_Semparuk,_Sambas"
     },
     {
       "id": "salatiga/parit-baru",
       "name": "Parit Baru",
       "type": "desa",
       "parentId": "salatiga",
-      "code": "6101022001"
+      "code": "6101022001",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.18",
+      "adm4Code": "61.01.18.2001",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Parit_Baru,_Salatiga,_Sambas"
     },
     {
       "id": "salatiga/salatiga",
       "name": "Salatiga",
       "type": "desa",
       "parentId": "salatiga",
-      "code": "6101022002"
+      "code": "6101022002",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.18",
+      "adm4Code": "61.01.18.2005",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Salatiga,_Salatiga,_Sambas"
     },
     {
       "id": "salatiga/sungai-toman",
       "name": "Sungai Toman",
       "type": "desa",
       "parentId": "salatiga",
-      "code": "6101022003"
+      "code": "6101022003",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.18",
+      "adm4Code": "61.01.18.2002",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Sungai_Toman,_Salatiga,_Sambas"
     },
     {
       "id": "salatiga/serumpun",
       "name": "Serumpun",
       "type": "desa",
       "parentId": "salatiga",
-      "code": "6101022004"
+      "code": "6101022004",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.18",
+      "adm4Code": "61.01.18.2004",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Serumpun,_Salatiga,_Sambas"
     },
     {
       "id": "salatiga/serunai",
       "name": "Serunai",
       "type": "desa",
       "parentId": "salatiga",
-      "code": "6101022005"
+      "code": "6101022005",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.18",
+      "adm4Code": "61.01.18.2003",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Serunai,_Salatiga,_Sambas"
     },
     {
       "id": "tebas/seret-ayon",
       "name": "Seret Ayon",
       "type": "desa",
       "parentId": "tebas",
-      "code": "6101030001"
+      "code": "6101030001",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.04",
+      "adm4Code": "61.01.04.2023",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Seiret_Ayon,_Tebas,_Sambas"
     },
     {
       "id": "tebas/maribas",
       "name": "Maribas",
       "type": "desa",
       "parentId": "tebas",
-      "code": "6101030002"
+      "code": "6101030002",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.04",
+      "adm4Code": "61.01.04.2022",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Maribas,_Tebas,_Sambas"
     },
     {
       "id": "tebas/batu-makjage",
       "name": "Batu Makjage",
       "type": "desa",
       "parentId": "tebas",
-      "code": "6101030003"
+      "code": "6101030003",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.04",
+      "adm4Code": "61.01.04.2016",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Batu_Makjage,_Tebas,_Sambas"
     },
     {
       "id": "tebas/bukit-sigoler",
       "name": "Bukit Sigoler",
       "type": "desa",
       "parentId": "tebas",
-      "code": "6101030004"
+      "code": "6101030004",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.04",
+      "adm4Code": "61.01.04.2018"
     },
     {
       "id": "tebas/serindang",
       "name": "Serindang",
       "type": "desa",
       "parentId": "tebas",
-      "code": "6101030005"
+      "code": "6101030005",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.04",
+      "adm4Code": "61.01.04.2017",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Serindang,_Tebas,_Sambas"
     },
     {
       "id": "tebas/matang-labong",
       "name": "Matang Labong",
       "type": "desa",
       "parentId": "tebas",
-      "code": "6101030006"
+      "code": "6101030006",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.04",
+      "adm4Code": "61.01.04.2019",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Matang_Labong,_Tebas,_Sambas"
     },
     {
       "id": "tebas/mak-tangguk",
-      "name": "Mak Tangguk",
+      "name": "Maktangguk",
       "type": "desa",
       "parentId": "tebas",
-      "code": "6101030007"
+      "code": "6101030007",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.04",
+      "adm4Code": "61.01.04.2020",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Maktangguk,_Tebas,_Sambas"
     },
     {
       "id": "tebas/segedong",
       "name": "Segedong",
       "type": "desa",
       "parentId": "tebas",
-      "code": "6101030008"
+      "code": "6101030008",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.04",
+      "adm4Code": "61.01.04.2011",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Segedong,_Tebas,_Sambas"
     },
     {
       "id": "tebas/pusaka",
       "name": "Pusaka",
       "type": "desa",
       "parentId": "tebas",
-      "code": "6101030009"
+      "code": "6101030009",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.04",
+      "adm4Code": "61.01.04.2010",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Pusaka,_Tebas,_Sambas"
     },
     {
       "id": "tebas/mensere",
       "name": "Mensere",
       "type": "desa",
       "parentId": "tebas",
-      "code": "6101030010"
+      "code": "6101030010",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.04",
+      "adm4Code": "61.01.04.2009",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Mensere,_Tebas,_Sambas"
     },
     {
       "id": "tebas/sungai-kelambu",
       "name": "Sungai Kelambu",
       "type": "desa",
       "parentId": "tebas",
-      "code": "6101030011"
+      "code": "6101030011",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.04",
+      "adm4Code": "61.01.04.2012",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Sungai_Kelambu,_Tebas,_Sambas"
     },
     {
       "id": "tebas/serumpun-buluh",
       "name": "Serumpun Buluh",
       "type": "desa",
       "parentId": "tebas",
-      "code": "6101030012"
+      "code": "6101030012",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.04",
+      "adm4Code": "61.01.04.2013",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Serumpun_Buluh,_Tebas,_Sambas"
     },
     {
       "id": "tebas/pangkalan-kongsi",
       "name": "Pangkalan Kongsi",
       "type": "desa",
       "parentId": "tebas",
-      "code": "6101030013"
+      "code": "6101030013",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.04",
+      "adm4Code": "61.01.04.2014",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Pangkalan_Kongsi,_Tebas,_Sambas"
     },
     {
       "id": "tebas/dungun-perapakan",
       "name": "Dungun Perapakan",
       "type": "desa",
       "parentId": "tebas",
-      "code": "6101030014"
+      "code": "6101030014",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.04",
+      "adm4Code": "61.01.04.2015",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Dungun_Perapakan,_Tebas,_Sambas"
     },
     {
       "id": "tebas/tebas-sungai",
       "name": "Tebas Sungai",
       "type": "desa",
       "parentId": "tebas",
-      "code": "6101030015"
+      "code": "6101030015",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.04",
+      "adm4Code": "61.01.04.2002",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Tebas_Sungai,_Tebas,_Sambas"
     },
     {
       "id": "tebas/sejiram",
       "name": "Sejiram",
       "type": "desa",
       "parentId": "tebas",
-      "code": "6101030016"
+      "code": "6101030016",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.04",
+      "adm4Code": "61.01.04.2006",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Sejiram,_Tebas,_Sambas"
     },
     {
       "id": "tebas/seberkat",
       "name": "Seberkat",
       "type": "desa",
       "parentId": "tebas",
-      "code": "6101030017"
+      "code": "6101030017",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.04",
+      "adm4Code": "61.01.04.2005",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Seberkat,_Tebas,_Sambas"
     },
     {
       "id": "tebas/sempalai",
       "name": "Sempalai",
       "type": "desa",
       "parentId": "tebas",
-      "code": "6101030018"
+      "code": "6101030018",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.04",
+      "adm4Code": "61.01.04.2003",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Sempalai,_Tebas,_Sambas"
     },
     {
       "id": "tebas/bekut",
       "name": "Bekut",
       "type": "desa",
       "parentId": "tebas",
-      "code": "6101030019"
+      "code": "6101030019",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.04",
+      "adm4Code": "61.01.04.2004",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Bekut,_Tebas,_Sambas"
     },
     {
       "id": "tebas/mak-rampai",
-      "name": "Mak Rampai",
+      "name": "Makrampai",
       "type": "desa",
       "parentId": "tebas",
-      "code": "6101030020"
+      "code": "6101030020",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.04",
+      "adm4Code": "61.01.04.2007",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Makrampai,_Tebas,_Sambas"
     },
     {
       "id": "tebas/tebas-kuala",
       "name": "Tebas Kuala",
       "type": "desa",
       "parentId": "tebas",
-      "code": "6101030021"
+      "code": "6101030021",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.04",
+      "adm4Code": "61.01.04.2001",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Tebas_Kuala,_Tebas,_Sambas"
     },
     {
       "id": "tebas/mekar-sekuntum",
       "name": "Mekar Sekuntum",
       "type": "desa",
       "parentId": "tebas",
-      "code": "6101030022"
+      "code": "6101030022",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.04",
+      "adm4Code": "61.01.04.2008",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Mekar_Sekuntum,_Tebas,_Sambas"
     },
     {
       "id": "tebas/segarau-parit",
       "name": "Segarau Parit",
       "type": "desa",
       "parentId": "tebas",
-      "code": "6101030023"
+      "code": "6101030023",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.04",
+      "adm4Code": "61.01.04.2021",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Segarau_Parit,_Tebas,_Sambas"
     },
     {
       "id": "tekarang/matang-segarau",
       "name": "Matang Segarau",
       "type": "desa",
       "parentId": "tekarang",
-      "code": "6101031001"
+      "code": "6101031001",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.12",
+      "adm4Code": "61.01.12.2007",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Matang_Segarau,_Tekarang,_Sambas"
     },
     {
       "id": "tekarang/rambayan",
       "name": "Rambayan",
       "type": "desa",
       "parentId": "tekarang",
-      "code": "6101031002"
+      "code": "6101031002",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.12",
+      "adm4Code": "61.01.12.2005",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Rambayan,_Tekarang,_Sambas"
     },
     {
       "id": "tekarang/sari-makmur",
       "name": "Sari Makmur",
       "type": "desa",
       "parentId": "tekarang",
-      "code": "6101031003"
+      "code": "6101031003",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.12",
+      "adm4Code": "61.01.12.2004",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Sari_Makmur,_Tekarang,_Sambas"
     },
     {
       "id": "tekarang/tekarang",
       "name": "Tekarang",
       "type": "desa",
       "parentId": "tekarang",
-      "code": "6101031004"
+      "code": "6101031004",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.12",
+      "adm4Code": "61.01.12.2001",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Tekarang,_Tekarang,_Sambas"
     },
     {
       "id": "tekarang/sempadian",
       "name": "Sempadian",
       "type": "desa",
       "parentId": "tekarang",
-      "code": "6101031005"
+      "code": "6101031005",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.12",
+      "adm4Code": "61.01.12.2006",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Sempadian,_Tekarang,_Sambas"
     },
     {
       "id": "tekarang/cepala",
       "name": "Cepala",
       "type": "desa",
       "parentId": "tekarang",
-      "code": "6101031006"
+      "code": "6101031006",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.12",
+      "adm4Code": "61.01.12.2003",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Cepala,_Tekarang,_Sambas"
     },
     {
       "id": "tekarang/merubung",
       "name": "Merubung",
       "type": "desa",
       "parentId": "tekarang",
-      "code": "6101031007"
+      "code": "6101031007",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.12",
+      "adm4Code": "61.01.12.2002",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Merubung,_Tekarang,_Sambas"
     },
     {
       "id": "sambas/sungai-rambah",
       "name": "Sungai Rambah",
       "type": "desa",
       "parentId": "sambas",
-      "code": "6101040019"
+      "code": "6101040019",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.01",
+      "adm4Code": "61.01.01.2015",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Sungai_Rambah,_Sambas,_Sambas"
     },
     {
       "id": "sambas/gapura",
       "name": "Gapura",
       "type": "desa",
       "parentId": "sambas",
-      "code": "6101040020"
+      "code": "6101040020",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.01",
+      "adm4Code": "61.01.01.2023",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Gapura,_Sambas,_Sambas"
     },
     {
       "id": "sambas/kartiasa",
       "name": "Kartiasa",
       "type": "desa",
       "parentId": "sambas",
-      "code": "6101040021"
+      "code": "6101040021",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.01",
+      "adm4Code": "61.01.01.2012",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Kartiasa,_Sambas,_Sambas"
     },
     {
       "id": "sambas/saing-rambi",
       "name": "Saing Rambi",
       "type": "desa",
       "parentId": "sambas",
-      "code": "6101040022"
+      "code": "6101040022",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.01",
+      "adm4Code": "61.01.01.2013",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Saing_Rambi,_Sambas,_Sambas"
     },
     {
       "id": "sambas/lumbang",
       "name": "Lumbang",
       "type": "desa",
       "parentId": "sambas",
-      "code": "6101040023"
+      "code": "6101040023",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.01",
+      "adm4Code": "61.01.01.2014",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Lumbang,_Sambas,_Sambas"
     },
     {
       "id": "sambas/durian",
       "name": "Durian",
       "type": "desa",
       "parentId": "sambas",
-      "code": "6101040024"
+      "code": "6101040024",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.01",
+      "adm4Code": "61.01.01.2006",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Durian,_Sambas,_Sambas"
     },
     {
       "id": "sambas/pasar-melayu",
       "name": "Pasar Melayu",
       "type": "desa",
       "parentId": "sambas",
-      "code": "6101040025"
+      "code": "6101040025",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.01",
+      "adm4Code": "61.01.01.2005",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Pasar_Melayu,_Sambas,_Sambas"
     },
     {
       "id": "sambas/pendawan",
       "name": "Pendawan",
       "type": "desa",
       "parentId": "sambas",
-      "code": "6101040026"
+      "code": "6101040026",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.01",
+      "adm4Code": "61.01.01.2004",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Pendawan,_Sambas,_Sambas"
     },
     {
       "id": "sambas/tanjung-bugis",
       "name": "Tanjung Bugis",
       "type": "desa",
       "parentId": "sambas",
-      "code": "6101040027"
+      "code": "6101040027",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.01",
+      "adm4Code": "61.01.01.2003",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Tanjung_Bugis,_Sambas,_Sambas"
     },
     {
       "id": "sambas/lubuk-dagang",
       "name": "Lubuk Dagang",
       "type": "desa",
       "parentId": "sambas",
-      "code": "6101040028"
+      "code": "6101040028",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.01",
+      "adm4Code": "61.01.01.2002",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Lubuk_Dagang,_Sambas,_Sambas"
     },
     {
       "id": "sambas/dalam-kaum",
       "name": "Dalam Kaum",
       "type": "desa",
       "parentId": "sambas",
-      "code": "6101040029"
+      "code": "6101040029",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.01",
+      "adm4Code": "61.01.01.2001",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Dalam_Kaum,_Sambas,_Sambas"
     },
     {
       "id": "sambas/tanjung-mekar",
       "name": "Tanjung Mekar",
       "type": "desa",
       "parentId": "sambas",
-      "code": "6101040030"
+      "code": "6101040030",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.01",
+      "adm4Code": "61.01.01.2010",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Tanjung_Mekar,_Sambas,_Sambas"
     },
     {
       "id": "sambas/tumuk-manggis",
       "name": "Tumuk Manggis",
       "type": "desa",
       "parentId": "sambas",
-      "code": "6101040031"
+      "code": "6101040031",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.01",
+      "adm4Code": "61.01.01.2009",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Tumuk_Manggis,_Sambas,_Sambas"
     },
     {
       "id": "sambas/jagur",
       "name": "Jagur",
       "type": "desa",
       "parentId": "sambas",
-      "code": "6101040032"
+      "code": "6101040032",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.01",
+      "adm4Code": "61.01.01.2008",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Jagur,_Sambas,_Sambas"
     },
     {
       "id": "sambas/lorong",
       "name": "Lorong",
       "type": "desa",
       "parentId": "sambas",
-      "code": "6101040033"
+      "code": "6101040033",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.01",
+      "adm4Code": "61.01.01.2007",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Lorong,_Sambas,_Sambas"
     },
     {
       "id": "sambas/sebayan",
       "name": "Sebayan",
       "type": "desa",
       "parentId": "sambas",
-      "code": "6101040034"
+      "code": "6101040034",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.01",
+      "adm4Code": "61.01.01.2011",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Sebayan,_Sambas,_Sambas"
     },
     {
       "id": "sambas/sumber-harapan",
       "name": "Sumber Harapan",
       "type": "desa",
       "parentId": "sambas",
-      "code": "6101040035"
+      "code": "6101040035",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.01",
+      "adm4Code": "61.01.01.2024",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Sumber_Harapan,_Sambas,_Sambas"
     },
     {
       "id": "sambas/semangau",
       "name": "Semangau",
       "type": "desa",
       "parentId": "sambas",
-      "code": "6101040040"
+      "code": "6101040040",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.01",
+      "adm4Code": "61.01.01.2029",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Semangau,_Sambas,_Sambas"
     },
     {
       "id": "subah/tebuah-elok",
       "name": "Tebuah Elok",
       "type": "desa",
       "parentId": "subah",
-      "code": "6101041001"
+      "code": "6101041001",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.10",
+      "adm4Code": "61.01.10.2005",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Tebuah_Elok,_Subah,_Sambas"
     },
     {
       "id": "subah/mensade",
       "name": "Mensade",
       "type": "desa",
       "parentId": "subah",
-      "code": "6101041002"
+      "code": "6101041002",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.10",
+      "adm4Code": "61.01.10.2010",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Mensade,_Subah,_Sambas"
     },
     {
       "id": "subah/sungai-sapa",
-      "name": "Sungai Sapa",
+      "name": "Sungai Sapa'",
       "type": "desa",
       "parentId": "subah",
-      "code": "6101041003"
+      "code": "6101041003",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.10",
+      "adm4Code": "61.01.10.2002"
     },
     {
       "id": "subah/sempurna",
       "name": "Sempurna",
       "type": "desa",
       "parentId": "subah",
-      "code": "6101041004"
+      "code": "6101041004",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.10",
+      "adm4Code": "61.01.10.2009",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Sempurna,_Subah,_Sambas"
     },
     {
       "id": "subah/bukit-mulya",
       "name": "Bukit Mulya",
       "type": "desa",
       "parentId": "subah",
-      "code": "6101041005"
+      "code": "6101041005",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.10",
+      "adm4Code": "61.01.10.2007",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Bukit_Mulya,_Subah,_Sambas"
     },
     {
       "id": "subah/sungai-deden",
       "name": "Sungai Deden",
       "type": "desa",
       "parentId": "subah",
-      "code": "6101041006"
+      "code": "6101041006",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.10",
+      "adm4Code": "61.01.10.2006",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Sungai_Deden,_Subah,_Sambas"
     },
     {
       "id": "subah/sabung",
       "name": "Sabung",
       "type": "desa",
       "parentId": "subah",
-      "code": "6101041007"
+      "code": "6101041007",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.10",
+      "adm4Code": "61.01.10.2004",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Sabung,_Subah,_Sambas"
     },
     {
       "id": "subah/mukti-raharja",
       "name": "Mukti Raharja",
       "type": "desa",
       "parentId": "subah",
-      "code": "6101041008"
+      "code": "6101041008",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.10",
+      "adm4Code": "61.01.10.2008",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Mukti_Raharja,_Subah,_Sambas"
     },
     {
       "id": "subah/karaban-jaya",
       "name": "Karaban Jaya",
       "type": "desa",
       "parentId": "subah",
-      "code": "6101041009"
+      "code": "6101041009",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.10",
+      "adm4Code": "61.01.10.2011",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Karaban_Jaya,_Subah,_Sambas"
     },
     {
       "id": "subah/balai-gemuruh",
       "name": "Balai Gemuruh",
       "type": "desa",
       "parentId": "subah",
-      "code": "6101041010"
+      "code": "6101041010",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.10",
+      "adm4Code": "61.01.10.2001",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Balai_Gemuruh,_Subah,_Sambas"
     },
     {
       "id": "subah/madak",
       "name": "Madak",
       "type": "desa",
       "parentId": "subah",
-      "code": "6101041011"
+      "code": "6101041011",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.10",
+      "adm4Code": "61.01.10.2003",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Madak,_Subah,_Sambas"
     },
     {
       "id": "subah/arga-pura",
       "name": "Arga Pura",
       "type": "desa",
       "parentId": "subah",
-      "code": "6101102012"
+      "code": "6101102012",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.10",
+      "adm4Code": "61.01.10.2012",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Arga_Pura,_Subah,_Sambas"
     },
     {
       "id": "subah/sapak-hulu-trans",
       "name": "Sapak Hulu Trans",
       "type": "desa",
       "parentId": "subah",
-      "code": "6101102013"
+      "code": "6101102013",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.10",
+      "adm4Code": "61.01.10.2013",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Sapak_Hulu_Trans,_Subah,_Sambas"
     },
     {
       "id": "sebawi/sebawi",
       "name": "Sebawi",
       "type": "desa",
       "parentId": "sebawi",
-      "code": "6101042001"
+      "code": "6101042001",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.15",
+      "adm4Code": "61.01.15.2003",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Sebawi,_Sebawi,_Sambas"
     },
     {
       "id": "sebawi/sempelai-sebedang",
-      "name": "Sempelai Sebedang",
+      "name": "Sempalai Sebedang",
       "type": "desa",
       "parentId": "sebawi",
-      "code": "6101042002"
+      "code": "6101042002",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.15",
+      "adm4Code": "61.01.15.2006",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Sempalai_Sebedang,_Sebawi,_Sambas"
     },
     {
       "id": "sebawi/sepuk-tanjung",
       "name": "Sepuk Tanjung",
       "type": "desa",
       "parentId": "sebawi",
-      "code": "6101042003"
+      "code": "6101042003",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.15",
+      "adm4Code": "61.01.15.2004",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Sepuk_Tanjung,_Sebawi,_Sambas"
     },
     {
       "id": "sebawi/sebangun",
       "name": "Sebangun",
       "type": "desa",
       "parentId": "sebawi",
-      "code": "6101042004"
+      "code": "6101042004",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.15",
+      "adm4Code": "61.01.15.2005",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Sebangun,_Sebawi,_Sambas"
     },
     {
       "id": "sebawi/tempatan",
       "name": "Tempatan",
       "type": "desa",
       "parentId": "sebawi",
-      "code": "6101042005"
+      "code": "6101042005",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.15",
+      "adm4Code": "61.01.15.2007",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Tempatan,_Sebawi,_Sambas"
     },
     {
       "id": "sebawi/tebing-batu",
       "name": "Tebing Batu",
       "type": "desa",
       "parentId": "sebawi",
-      "code": "6101042006"
+      "code": "6101042006",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.15",
+      "adm4Code": "61.01.15.2002",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Tebing_Batu,_Sebawi,_Sambas"
     },
     {
       "id": "sebawi/rantau-panjang",
       "name": "Rantau Panjang",
       "type": "desa",
       "parentId": "sebawi",
-      "code": "6101042007"
+      "code": "6101042007",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.15",
+      "adm4Code": "61.01.15.2001",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Rantau_Panjang,_Sebawi,_Sambas"
     },
     {
       "id": "sajad/jirak",
       "name": "Jirak",
       "type": "desa",
       "parentId": "sajad",
-      "code": "6101043001"
+      "code": "6101043001",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.14",
+      "adm4Code": "61.01.14.2001",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Jirak,_Sajad,_Sambas"
     },
     {
       "id": "sajad/tengguli",
       "name": "Tengguli",
       "type": "desa",
       "parentId": "sajad",
-      "code": "6101043002"
+      "code": "6101043002",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.14",
+      "adm4Code": "61.01.14.2002",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Tengguli,_Sajad,_Sambas"
     },
     {
       "id": "sajad/mekar-jaya",
       "name": "Mekar Jaya",
       "type": "desa",
       "parentId": "sajad",
-      "code": "6101043003"
+      "code": "6101043003",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.14",
+      "adm4Code": "61.01.14.2003",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Mekar_Jaya,_Sajad,_Sambas"
     },
     {
       "id": "sajad/beringin",
       "name": "Beringin",
       "type": "desa",
       "parentId": "sajad",
-      "code": "6101043004"
+      "code": "6101043004",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.14",
+      "adm4Code": "61.01.14.2004",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Beringin,_Sajad,_Sambas"
     },
     {
       "id": "jawai/dungun-laut",
       "name": "Dungun Laut",
       "type": "desa",
       "parentId": "jawai",
-      "code": "6101050010"
+      "code": "6101050010",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.03",
+      "adm4Code": "61.01.03.2011",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Dungun_Laut,_Jawai,_Sambas"
     },
     {
       "id": "jawai/sentebang",
       "name": "Sentebang",
       "type": "desa",
       "parentId": "jawai",
-      "code": "6101050011"
+      "code": "6101050011",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.03",
+      "adm4Code": "61.01.03.2010",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Sentebang,_Jawai,_Sambas"
     },
     {
       "id": "jawai/sungai-nyirih",
       "name": "Sungai Nyirih",
       "type": "desa",
       "parentId": "jawai",
-      "code": "6101050012"
+      "code": "6101050012",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.03",
+      "adm4Code": "61.01.03.2009",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Sungai_Nyirih,_Jawai,_Sambas"
     },
     {
       "id": "jawai/bakau",
       "name": "Bakau",
       "type": "desa",
       "parentId": "jawai",
-      "code": "6101050013"
+      "code": "6101050013",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.03",
+      "adm4Code": "61.01.03.2008",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Bakau,_Jawai,_Sambas"
     },
     {
       "id": "jawai/parit-setia",
       "name": "Parit Setia",
       "type": "desa",
       "parentId": "jawai",
-      "code": "6101050014"
+      "code": "6101050014",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.03",
+      "adm4Code": "61.01.03.2007",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Parit_Setia,_Jawai,_Sambas"
     },
     {
       "id": "jawai/pelimpaan",
       "name": "Pelimpaan",
       "type": "desa",
       "parentId": "jawai",
-      "code": "6101050015"
+      "code": "6101050015",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.03",
+      "adm4Code": "61.01.03.2006",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Pelimpaan,_Jawai,_Sambas"
     },
     {
       "id": "jawai/sarang-burung-kuala",
       "name": "Sarang Burung Kuala",
       "type": "desa",
       "parentId": "jawai",
-      "code": "6101050016"
+      "code": "6101050016",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.03",
+      "adm4Code": "61.01.03.2005",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Sarang_Burung_Kuala,_Jawai,_Sambas"
     },
     {
       "id": "jawai/sarang-burung-usrat",
       "name": "Sarang Burung Usrat",
       "type": "desa",
       "parentId": "jawai",
-      "code": "6101050017"
+      "code": "6101050017",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.03",
+      "adm4Code": "61.01.03.2004",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Sarang_Burung_Usrat,_Jawai,_Sambas"
     },
     {
       "id": "jawai/sarang-burung-kolam",
       "name": "Sarang Burung Kolam",
       "type": "desa",
       "parentId": "jawai",
-      "code": "6101050018"
+      "code": "6101050018",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.03",
+      "adm4Code": "61.01.03.2003",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Sarang_Burung_Kolam,_Jawai,_Sambas"
     },
     {
       "id": "jawai/sungai-nilam",
       "name": "Sungai Nilam",
       "type": "desa",
       "parentId": "jawai",
-      "code": "6101050019"
+      "code": "6101050019",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.03",
+      "adm4Code": "61.01.03.2002",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Sungai_Nilam,_Jawai,_Sambas"
     },
     {
       "id": "jawai/sarang-burung-danau",
       "name": "Sarang Burung Danau",
       "type": "desa",
       "parentId": "jawai",
-      "code": "6101050020"
+      "code": "6101050020",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.03",
+      "adm4Code": "61.01.03.2001",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Sarang_Burung_Danau,_Jawai,_Sambas"
     },
     {
       "id": "jawai/lambau",
       "name": "Lambau",
       "type": "desa",
       "parentId": "jawai",
-      "code": "6101050021"
+      "code": "6101050021",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.03",
+      "adm4Code": "61.01.03.2021",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Lambau,_Jawai,_Sambas"
     },
     {
       "id": "jawai/mutus-darussalam",
       "name": "Mutus Darussalam",
       "type": "desa",
       "parentId": "jawai",
-      "code": "6101050022"
+      "code": "6101050022",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.03",
+      "adm4Code": "61.01.03.2022",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Mutus_Darussalam,_Jawai,_Sambas"
     },
     {
       "id": "jawai-selatan/jawai-laut",
       "name": "Jawai Laut",
       "type": "desa",
       "parentId": "jawai-selatan",
-      "code": "6101051001"
+      "code": "6101051001",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.16",
+      "adm4Code": "61.01.16.2001",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Jawai_Laut,_Jawai_Selatan,_Sambas"
     },
     {
       "id": "jawai-selatan/jelu-air",
       "name": "Jelu Air",
       "type": "desa",
       "parentId": "jawai-selatan",
-      "code": "6101051002"
+      "code": "6101051002",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.16",
+      "adm4Code": "61.01.16.2002",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Jelu_Air,_Jawai_Selatan,_Sambas"
     },
     {
       "id": "jawai-selatan/sarilaba-b",
       "name": "Sarilaba B",
       "type": "desa",
       "parentId": "jawai-selatan",
-      "code": "6101051003"
+      "code": "6101051003",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.16",
+      "adm4Code": "61.01.16.2006"
     },
     {
       "id": "jawai-selatan/semperiuk-b",
       "name": "Semperiuk B",
       "type": "desa",
       "parentId": "jawai-selatan",
-      "code": "6101051004"
+      "code": "6101051004",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.16",
+      "adm4Code": "61.01.16.2008",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Semperiuk_B,_Jawai_Selatan,_Sambas"
     },
     {
       "id": "jawai-selatan/sabaran",
       "name": "Sabaran",
       "type": "desa",
       "parentId": "jawai-selatan",
-      "code": "6101051005"
+      "code": "6101051005",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.16",
+      "adm4Code": "61.01.16.2009"
     },
     {
       "id": "jawai-selatan/semperiuk-a",
       "name": "Semperiuk A",
       "type": "desa",
       "parentId": "jawai-selatan",
-      "code": "6101051006"
+      "code": "6101051006",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.16",
+      "adm4Code": "61.01.16.2007"
     },
     {
       "id": "jawai-selatan/sarilaba-a",
       "name": "Sarilaba A",
       "type": "desa",
       "parentId": "jawai-selatan",
-      "code": "6101051007"
+      "code": "6101051007",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.16",
+      "adm4Code": "61.01.16.2005"
     },
     {
       "id": "jawai-selatan/matang-terap",
       "name": "Matang Terap",
       "type": "desa",
       "parentId": "jawai-selatan",
-      "code": "6101051008"
+      "code": "6101051008",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.16",
+      "adm4Code": "61.01.16.2003",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Matang_Terap,_Jawai_Selatan,_Sambas"
     },
     {
       "id": "jawai-selatan/suah-api",
       "name": "Suah Api",
       "type": "desa",
       "parentId": "jawai-selatan",
-      "code": "6101051009"
+      "code": "6101051009",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.16",
+      "adm4Code": "61.01.16.2004",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Suah_Api,_Jawai_Selatan,_Sambas"
     },
     {
       "id": "teluk-keramat/teluk-kaseh",
       "name": "Teluk Kaseh",
       "type": "desa",
       "parentId": "teluk-keramat",
-      "code": "6101060001"
+      "code": "6101060001",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.02",
+      "adm4Code": "61.01.02.2010",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Teluk_Kaseh,_Teluk_Keramat,_Sambas"
     },
     {
       "id": "teluk-keramat/sengawang",
       "name": "Sengawang",
       "type": "desa",
       "parentId": "teluk-keramat",
-      "code": "6101060002"
+      "code": "6101060002",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.02",
+      "adm4Code": "61.01.02.2009",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Sengawang,_Teluk_Keramat,_Sambas"
     },
     {
       "id": "teluk-keramat/sungai-baru",
       "name": "Sungai Baru",
       "type": "desa",
       "parentId": "teluk-keramat",
-      "code": "6101060003"
+      "code": "6101060003",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.02",
+      "adm4Code": "61.01.02.2008",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Sungai_Baru,_Teluk_Keramat,_Sambas"
     },
     {
       "id": "teluk-keramat/berlimang",
       "name": "Berlimang",
       "type": "desa",
       "parentId": "teluk-keramat",
-      "code": "6101060004"
+      "code": "6101060004",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.02",
+      "adm4Code": "61.01.02.2007",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Berlimang,_Teluk_Keramat,_Sambas"
     },
     {
       "id": "teluk-keramat/puringan",
       "name": "Puringan",
       "type": "desa",
       "parentId": "teluk-keramat",
-      "code": "6101060005"
+      "code": "6101060005",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.02",
+      "adm4Code": "61.01.02.2006",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Puringan,_Teluk_Keramat,_Sambas"
     },
     {
       "id": "teluk-keramat/kubangga",
       "name": "Kubangga",
       "type": "desa",
       "parentId": "teluk-keramat",
-      "code": "6101060006"
+      "code": "6101060006",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.02",
+      "adm4Code": "61.01.02.2013",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Kubangga,_Teluk_Keramat,_Sambas"
     },
     {
       "id": "teluk-keramat/tambatan",
       "name": "Tambatan",
       "type": "desa",
       "parentId": "teluk-keramat",
-      "code": "6101060007"
+      "code": "6101060007",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.02",
+      "adm4Code": "61.01.02.2012",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Tambatan,_Teluk_Keramat,_Sambas"
     },
     {
       "id": "teluk-keramat/lela",
       "name": "Lela",
       "type": "desa",
       "parentId": "teluk-keramat",
-      "code": "6101060008"
+      "code": "6101060008",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.02",
+      "adm4Code": "61.01.02.2005",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Lela,_Teluk_Keramat,_Sambas"
     },
     {
       "id": "teluk-keramat/sungai-kumpai",
       "name": "Sungai Kumpai",
       "type": "desa",
       "parentId": "teluk-keramat",
-      "code": "6101060009"
+      "code": "6101060009",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.02",
+      "adm4Code": "61.01.02.2001",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Sungai_Kumpai,_Teluk_Keramat,_Sambas"
     },
     {
       "id": "teluk-keramat/sekura",
       "name": "Sekura",
       "type": "desa",
       "parentId": "teluk-keramat",
-      "code": "6101060010"
+      "code": "6101060010",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.02",
+      "adm4Code": "61.01.02.2002",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Sekura,_Teluk_Keramat,_Sambas"
     },
     {
       "id": "teluk-keramat/sepadu",
       "name": "Sepadu",
       "type": "desa",
       "parentId": "teluk-keramat",
-      "code": "6101060011"
+      "code": "6101060011",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.02",
+      "adm4Code": "61.01.02.2011",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Sepadu,_Teluk_Keramat,_Sambas"
     },
     {
       "id": "teluk-keramat/tanjung-keracut",
       "name": "Tanjung Keracut",
       "type": "desa",
       "parentId": "teluk-keramat",
-      "code": "6101060012"
+      "code": "6101060012",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.02",
+      "adm4Code": "61.01.02.2028"
     },
     {
       "id": "teluk-keramat/sebagu",
       "name": "Sebagu",
       "type": "desa",
       "parentId": "teluk-keramat",
-      "code": "6101060013"
+      "code": "6101060013",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.02",
+      "adm4Code": "61.01.02.2029",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Sebagu,_Teluk_Keramat,_Sambas"
     },
     {
       "id": "teluk-keramat/kuala-pangkalan-keramat",
       "name": "Kuala Pangkalan Keramat",
       "type": "desa",
       "parentId": "teluk-keramat",
-      "code": "6101060019"
+      "code": "6101060019",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.02",
+      "adm4Code": "61.01.02.2031",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Kuala_Pangkalan_Keramat,_Teluk_Keramat,_Sambas"
     },
     {
       "id": "teluk-keramat/mekar-sekuntum",
       "name": "Mekar Sekuntum",
       "type": "desa",
       "parentId": "teluk-keramat",
-      "code": "6101060020"
+      "code": "6101060020",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.02",
+      "adm4Code": "61.01.02.2030",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Mekar_Sekuntum,_Teluk_Keramat,_Sambas"
     },
     {
       "id": "teluk-keramat/teluk-kembang",
       "name": "Teluk Kembang",
       "type": "desa",
       "parentId": "teluk-keramat",
-      "code": "6101060021"
+      "code": "6101060021",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.02",
+      "adm4Code": "61.01.02.2026",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Teluk_Kembang,_Teluk_Keramat,_Sambas"
     },
     {
       "id": "teluk-keramat/sungai-serabek",
       "name": "Sungai Serabek",
       "type": "desa",
       "parentId": "teluk-keramat",
-      "code": "6101060022"
+      "code": "6101060022",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.02",
+      "adm4Code": "61.01.02.2020",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Sungai_Serabek,_Teluk_Keramat,_Sambas"
     },
     {
       "id": "teluk-keramat/pedada",
       "name": "Pedada",
       "type": "desa",
       "parentId": "teluk-keramat",
-      "code": "6101060023"
+      "code": "6101060023",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.02",
+      "adm4Code": "61.01.02.2004",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Pedada,_Teluk_Keramat,_Sambas"
     },
     {
       "id": "teluk-keramat/tri-mandayan",
       "name": "Tri Mandayan",
       "type": "desa",
       "parentId": "teluk-keramat",
-      "code": "6101060024"
+      "code": "6101060024",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.02",
+      "adm4Code": "61.01.02.2003",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Tri_Mandayan,_Teluk_Keramat,_Sambas"
     },
     {
       "id": "teluk-keramat/sayang-sedayu",
       "name": "Sayang Sedayu",
       "type": "desa",
       "parentId": "teluk-keramat",
-      "code": "6101060025"
+      "code": "6101060025",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.02",
+      "adm4Code": "61.01.02.2021",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Sayang_Sedayu,_Teluk_Keramat,_Sambas"
     },
     {
       "id": "teluk-keramat/samustida",
       "name": "Samustida",
       "type": "desa",
       "parentId": "teluk-keramat",
-      "code": "6101060026"
+      "code": "6101060026",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.02",
+      "adm4Code": "61.01.02.2027",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Samustida,_Teluk_Keramat,_Sambas"
     },
     {
       "id": "teluk-keramat/pipit-teja",
       "name": "Pipit Teja",
       "type": "desa",
       "parentId": "teluk-keramat",
-      "code": "6101060027"
+      "code": "6101060027",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.02",
+      "adm4Code": "61.01.02.2022",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Pipit_Teja,_Teluk_Keramat,_Sambas"
     },
     {
       "id": "teluk-keramat/mulia",
       "name": "Mulia",
       "type": "desa",
       "parentId": "teluk-keramat",
-      "code": "6101060035"
+      "code": "6101060035",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.02",
+      "adm4Code": "61.01.02.2025",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Mulia,_Teluk_Keramat,_Sambas"
     },
     {
       "id": "teluk-keramat/matang-segantar",
       "name": "Matang Segantar",
       "type": "desa",
       "parentId": "teluk-keramat",
-      "code": "6101060036"
+      "code": "6101060036",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.02",
+      "adm4Code": "61.01.02.2024",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Matang_Segantar,_Teluk_Keramat,_Sambas"
     },
     {
       "id": "teluk-keramat/sabing",
       "name": "Sabing",
       "type": "desa",
       "parentId": "teluk-keramat",
-      "code": "6101060037"
+      "code": "6101060037",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.02",
+      "adm4Code": "61.01.02.2032",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Sabing,_Teluk_Keramat,_Sambas"
     },
     {
       "id": "galing/ratu-sepudak",
       "name": "Ratu Sepudak",
       "type": "desa",
       "parentId": "galing",
-      "code": "6101061001"
+      "code": "6101061001",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.11",
+      "adm4Code": "61.01.11.2006",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Ratu_Sepudak,_Galing,_Sambas"
     },
     {
       "id": "galing/sungai-palah",
       "name": "Sungai Palah",
       "type": "desa",
       "parentId": "galing",
-      "code": "6101061002"
+      "code": "6101061002",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.11",
+      "adm4Code": "61.01.11.2002",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Sungai_Palah,_Galing,_Sambas"
     },
     {
       "id": "galing/sagu",
       "name": "Sagu",
       "type": "desa",
       "parentId": "galing",
-      "code": "6101061003"
+      "code": "6101061003",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.11",
+      "adm4Code": "61.01.11.2001",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Sagu,_Galing,_Sambas"
     },
     {
       "id": "galing/tempapan-kuala",
       "name": "Tempapan Kuala",
       "type": "desa",
       "parentId": "galing",
-      "code": "6101061004"
+      "code": "6101061004",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.11",
+      "adm4Code": "61.01.11.2004",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Tempapan_Kuala,_Galing,_Sambas"
     },
     {
       "id": "galing/galing",
       "name": "Galing",
       "type": "desa",
       "parentId": "galing",
-      "code": "6101061005"
+      "code": "6101061005",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.11",
+      "adm4Code": "61.01.11.2003",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Galing,_Galing,_Sambas"
     },
     {
       "id": "galing/tempapan-hulu",
       "name": "Tempapan Hulu",
       "type": "desa",
       "parentId": "galing",
-      "code": "6101061006"
+      "code": "6101061006",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.11",
+      "adm4Code": "61.01.11.2005",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Tempapan_Hulu,_Galing,_Sambas"
     },
     {
       "id": "galing/tri-kembang",
       "name": "Tri Kembang",
       "type": "desa",
       "parentId": "galing",
-      "code": "6101061007"
+      "code": "6101061007",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.11",
+      "adm4Code": "61.01.11.2007",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Tri_Kembang,_Galing,_Sambas"
     },
     {
       "id": "galing/tri-gadu",
       "name": "Tri Gadu",
       "type": "desa",
       "parentId": "galing",
-      "code": "6101061008"
+      "code": "6101061008",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.11",
+      "adm4Code": "61.01.11.2008",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Tri_Gadu,_Galing,_Sambas"
     },
     {
       "id": "galing/sijang",
       "name": "Sijang",
       "type": "desa",
       "parentId": "galing",
-      "code": "6101061009"
+      "code": "6101061009",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.11",
+      "adm4Code": "61.01.11.2010",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Sijang,_Galing,_Sambas"
     },
     {
       "id": "galing/teluk-pandan",
       "name": "Teluk Pandan",
       "type": "desa",
       "parentId": "galing",
-      "code": "6101061010"
+      "code": "6101061010",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.11",
+      "adm4Code": "61.01.11.2009",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Teluk_Pandan,_Galing,_Sambas"
     },
     {
       "id": "tangaran/semata",
       "name": "Semata",
       "type": "desa",
       "parentId": "tangaran",
-      "code": "6101062001"
+      "code": "6101062001",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.17",
+      "adm4Code": "61.01.17.2004",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Semata,_Tangaran,_Sambas"
     },
     {
       "id": "tangaran/tangaran",
       "name": "Tangaran",
       "type": "desa",
       "parentId": "tangaran",
-      "code": "6101062002"
+      "code": "6101062002",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.17",
+      "adm4Code": "61.01.17.2001",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Tangaran,_Tangaran,_Sambas"
     },
     {
       "id": "tangaran/merpati",
       "name": "Merpati",
       "type": "desa",
       "parentId": "tangaran",
-      "code": "6101062003"
+      "code": "6101062003",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.17",
+      "adm4Code": "61.01.17.2005",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Merpati,_Tangaran,_Sambas"
     },
     {
       "id": "tangaran/simpang-empat",
       "name": "Simpang Empat",
       "type": "desa",
       "parentId": "tangaran",
-      "code": "6101062004"
+      "code": "6101062004",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.17",
+      "adm4Code": "61.01.17.2002",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Simpang_Empat,_Tangaran,_Sambas"
     },
     {
       "id": "tangaran/pancur",
       "name": "Pancur",
       "type": "desa",
       "parentId": "tangaran",
-      "code": "6101062005"
+      "code": "6101062005",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.17",
+      "adm4Code": "61.01.17.2006",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Pancur,_Tangaran,_Sambas"
     },
     {
       "id": "tangaran/arung-parak",
       "name": "Arung Parak",
       "type": "desa",
       "parentId": "tangaran",
-      "code": "6101062006"
+      "code": "6101062006",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.17",
+      "adm4Code": "61.01.17.2007",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Arung_Parak,_Tangaran,_Sambas"
     },
     {
       "id": "tangaran/merabuan",
       "name": "Merabuan",
       "type": "desa",
       "parentId": "tangaran",
-      "code": "6101062007"
+      "code": "6101062007",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.17",
+      "adm4Code": "61.01.17.2003",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Merabuan,_Tangaran,_Sambas"
     },
     {
       "id": "tangaran/arung-medang",
       "name": "Arung Medang",
       "type": "desa",
       "parentId": "tangaran",
-      "code": "6101062008"
+      "code": "6101062008",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.17",
+      "adm4Code": "61.01.17.2008",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Arung_Medang,_Tangaran,_Sambas"
     },
     {
       "id": "sejangkung/sepantai",
       "name": "Sepantai",
       "type": "desa",
       "parentId": "sejangkung",
-      "code": "6101070001"
+      "code": "6101070001",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.06",
+      "adm4Code": "61.01.06.2012",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Sepantai,_Sejangkung,_Sambas"
     },
     {
       "id": "sejangkung/semanga",
       "name": "Semanga",
       "type": "desa",
       "parentId": "sejangkung",
-      "code": "6101070002"
+      "code": "6101070002",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.06",
+      "adm4Code": "61.01.06.2011",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Semanga,_Sejangkung,_Sambas"
     },
     {
       "id": "sejangkung/perigi-limus",
       "name": "Perigi Limus",
       "type": "desa",
       "parentId": "sejangkung",
-      "code": "6101070003"
+      "code": "6101070003",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.06",
+      "adm4Code": "61.01.06.2010",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Perigi_Limus,_Sejangkung,_Sambas"
     },
     {
       "id": "sejangkung/senujuh",
       "name": "Senujuh",
       "type": "desa",
       "parentId": "sejangkung",
-      "code": "6101070004"
+      "code": "6101070004",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.06",
+      "adm4Code": "61.01.06.2009",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Senujuh,_Sejangkung,_Sambas"
     },
     {
       "id": "sejangkung/sendoyan",
       "name": "Sendoyan",
       "type": "desa",
       "parentId": "sejangkung",
-      "code": "6101070005"
+      "code": "6101070005",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.06",
+      "adm4Code": "61.01.06.2008",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Sendoyan,_Sejangkung,_Sambas"
     },
     {
       "id": "sejangkung/perigi-landu",
       "name": "Perigi Landu",
       "type": "desa",
       "parentId": "sejangkung",
-      "code": "6101070006"
+      "code": "6101070006",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.06",
+      "adm4Code": "61.01.06.2007",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Perigi_Landu,_Sejangkung,_Sambas"
     },
     {
       "id": "sejangkung/parit-raja",
       "name": "Parit Raja",
       "type": "desa",
       "parentId": "sejangkung",
-      "code": "6101070007"
+      "code": "6101070007",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.06",
+      "adm4Code": "61.01.06.2005",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Parit_Raja,_Sejangkung,_Sambas"
     },
     {
       "id": "sejangkung/piantus",
       "name": "Piantus",
       "type": "desa",
       "parentId": "sejangkung",
-      "code": "6101070008"
+      "code": "6101070008",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.06",
+      "adm4Code": "61.01.06.2006",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Piantus,_Sejangkung,_Sambas"
     },
     {
       "id": "sejangkung/sekuduk",
       "name": "Sekuduk",
       "type": "desa",
       "parentId": "sejangkung",
-      "code": "6101070009"
+      "code": "6101070009",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.06",
+      "adm4Code": "61.01.06.2003",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Sekuduk,_Sejangkung,_Sambas"
     },
     {
       "id": "sejangkung/setalik",
       "name": "Setalik",
       "type": "desa",
       "parentId": "sejangkung",
-      "code": "6101070010"
+      "code": "6101070010",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.06",
+      "adm4Code": "61.01.06.2004",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Setalik,_Sejangkung,_Sambas"
     },
     {
       "id": "sejangkung/sulung",
       "name": "Sulung",
       "type": "desa",
       "parentId": "sejangkung",
-      "code": "6101070011"
+      "code": "6101070011",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.06",
+      "adm4Code": "61.01.06.2001",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Sulung,_Sejangkung,_Sambas"
     },
     {
       "id": "sejangkung/penakalan",
       "name": "Penakalan",
       "type": "desa",
       "parentId": "sejangkung",
-      "code": "6101070012"
+      "code": "6101070012",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.06",
+      "adm4Code": "61.01.06.2002",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Penakalan,_Sejangkung,_Sambas"
     },
     {
       "id": "sajingan-besar/sebunga",
       "name": "Sebunga",
       "type": "desa",
       "parentId": "sajingan-besar",
-      "code": "6101080001"
+      "code": "6101080001",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.09",
+      "adm4Code": "61.01.09.2002",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Sebunga,_Sajingan_Besar,_Sambas"
     },
     {
       "id": "sajingan-besar/kaliau",
-      "name": "Kaliau",
+      "name": "Kaliau'",
       "type": "desa",
       "parentId": "sajingan-besar",
-      "code": "6101080002"
+      "code": "6101080002",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.09",
+      "adm4Code": "61.01.09.2001",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Kaliau,_Sajingan_Besar,_Sambas"
     },
     {
       "id": "sajingan-besar/sanatab",
       "name": "Sanatab",
       "type": "desa",
       "parentId": "sajingan-besar",
-      "code": "6101080003"
+      "code": "6101080003",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.09",
+      "adm4Code": "61.01.09.2004"
     },
     {
       "id": "sajingan-besar/santaban",
       "name": "Santaban",
       "type": "desa",
       "parentId": "sajingan-besar",
-      "code": "6101080004"
+      "code": "6101080004",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.09",
+      "adm4Code": "61.01.09.2003",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Santaban,_Sajingan_Besar,_Sambas"
     },
     {
       "id": "sajingan-besar/sungai-bening",
       "name": "Sungai Bening",
       "type": "desa",
       "parentId": "sajingan-besar",
-      "code": "6101080005"
+      "code": "6101080005",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.09",
+      "adm4Code": "61.01.09.2005",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Sungai_Bening,_Sajingan_Besar,_Sambas"
     },
     {
       "id": "paloh/kalimantan",
       "name": "Kalimantan",
       "type": "desa",
       "parentId": "paloh",
-      "code": "6101090001"
+      "code": "6101090001",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.08",
+      "adm4Code": "61.01.08.2006",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Kalimantan,_Paloh,_Sambas"
     },
     {
       "id": "paloh/matang-danau",
       "name": "Matang Danau",
       "type": "desa",
       "parentId": "paloh",
-      "code": "6101090002"
+      "code": "6101090002",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.08",
+      "adm4Code": "61.01.08.2005",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Matang_Danau,_Paloh,_Sambas"
     },
     {
       "id": "paloh/tanah-hitam",
       "name": "Tanah Hitam",
       "type": "desa",
       "parentId": "paloh",
-      "code": "6101090003"
+      "code": "6101090003",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.08",
+      "adm4Code": "61.01.08.2004",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Tanah_Hitam,_Paloh,_Sambas"
     },
     {
       "id": "paloh/malek",
       "name": "Malek",
       "type": "desa",
       "parentId": "paloh",
-      "code": "6101090004"
+      "code": "6101090004",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.08",
+      "adm4Code": "61.01.08.2003",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Malek,_Paloh,_Sambas"
     },
     {
       "id": "paloh/nibung",
       "name": "Nibung",
       "type": "desa",
       "parentId": "paloh",
-      "code": "6101090005"
+      "code": "6101090005",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.08",
+      "adm4Code": "61.01.08.2002",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Nibung,_Paloh,_Sambas"
     },
     {
       "id": "paloh/sebubus",
       "name": "Sebubus",
       "type": "desa",
       "parentId": "paloh",
-      "code": "6101090006"
+      "code": "6101090006",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.08",
+      "adm4Code": "61.01.08.2001",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Sebubus,_Paloh,_Sambas"
     },
     {
       "id": "paloh/temajuk",
       "name": "Temajuk",
       "type": "desa",
       "parentId": "paloh",
-      "code": "6101090007"
+      "code": "6101090007",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.08",
+      "adm4Code": "61.01.08.2007",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Temajuk,_Paloh,_Sambas"
     },
     {
       "id": "paloh/mentibar",
       "name": "Mentibar",
       "type": "desa",
       "parentId": "paloh",
-      "code": "6101090008"
+      "code": "6101090008",
+      "adm1Code": "61",
+      "adm2Code": "61.01",
+      "adm3Code": "61.01.08",
+      "adm4Code": "61.01.08.2008",
+      "wikipediaUrl": "https://id.wikipedia.org/wiki/Mentibar,_Paloh,_Sambas"
     }
   ]
 }
