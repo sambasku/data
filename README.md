@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="sambasku-v2.svg" alt="SambasKu" width="160" />
+</p>
+
 # data
 
 Sumber data statis publik (dilayani via jsDelivr: `cdn.jsdelivr.net/gh/sambasku/data@main/...`).
